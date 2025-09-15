@@ -1,0 +1,262 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background: #f4f4f4;
+    color: #000;
+}
+
+/* Шапка (header) */
+header {
+    display: flex;               
+    justify-content: space-between; 
+    align-items: center;          
+    padding: 15px 50px;           
+    background: #fff;            
+}
+
+/* Логотип */
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+}
+
+/* Навігація */
+nav a {
+    margin: 0 15px;
+    text-decoration: none;
+    color: #000;
+    font-weight: bold;
+    transition: color 0.3s, background 0.3s;
+    padding: 5px 10px;
+    border-radius: 5px;
+}
+
+nav a:hover {
+    background: #d9ff94;
+    color: black;
+}
+
+/* Герой-секція */
+.hero {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    padding: 50px;
+    background: white;
+}
+
+.hero-content {
+    flex: 1;
+    margin-right: 20px;
+}
+
+.hero h1 {
+    font-size: 36px;
+    margin-bottom: 10px;
+}
+
+.hero p {
+    font-size: 18px;
+    color: rgb(255, 255, 255);
+}
+
+.hero .stats {
+    font-size: 16px;
+    margin: 10px 0;
+}
+
+.hero-image {
+    max-width: 400px;
+}
+
+.hero-image img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+/* Екосистема */
+.ecosystem {
+    padding: 50px;
+    background: white;
+}
+
+.ecosystem h2 {
+    font-size: 24px;
+    text-transform: uppercase;
+}
+
+/* Карточки */
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    padding: 20px;
+}
+
+.card {
+    background: #e6e6e6;
+    padding: 15px;
+    border-radius: 10px;
+    text-align: center;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.card img {
+    width: 40px;
+    height: 40px;
+}
+
+.card.highlight {
+    background: #d9ff94;
+}
+
+.card:hover {
+    transform: scale(1.05);
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Кнопка */
+.button {
+    display: inline-block;
+    margin-top: 10px;
+    padding: 10px 15px;
+    background: black;
+    color: rgb(255, 255, 255);
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+/* Адаптивність */
+@media (max-width: 768px) {
+    .hero {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .hero-content {
+        margin-right: 0;
+    }
+
+    .hero-image {
+        max-width: 100%;
+    }
+
+    .cards {
+        grid-template-columns: 1fr;
+    }
+}
+.stats-section {
+    text-align: center;
+    padding: 50px 20px;
+}
+
+.stats-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.stat {
+    background: #ffffff;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    min-width: 150px;
+}
+
+.stat h3 {
+    font-size: 18px;
+    color: #333;
+}
+
+.stat p {
+    font-size: 22px;
+    font-weight: bold;
+    color: #007bff;
+}
+/* Стили карточек стейкинга */
+.staking-section {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    padding: 50px 20px;
+    flex-wrap: wrap;
+}
+
+.staking-card {
+    background: white;
+    border: 2px solid #b3e5fc;
+    border-radius: 15px;
+    padding: 20px;
+    width: 280px;
+    text-align: left;
+    position: relative;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.staking-card.highlight {
+    background: #b3e5fc;
+}
+
+.staking-card:hover {
+    transform: scale(1.05);
+    box-shadow: 0px 6px 15px rgba(0, 0, 0, 0.15);
+}
+
+.card-number {
+    font-size: 18px;
+    font-weight: bold;
+    color: #99ccff;
+    display: block;
+    margin-bottom: 10px;
+}
+
+.staking-card h3 {
+    font-size: 20px;
+    color: #000;
+    margin-bottom: 10px;
+}
+
+.staking-card p {
+    font-size: 14px;
+    color: #333;
+    line-height: 1.5;
+}
+
+.card-button {
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    background: #fff;
+    color: #000;
+    padding: 5px 10px;
+    border-radius: 50%;
+    font-weight: bold;
+    text-decoration: none;
+    box-shadow: 0px 2px 5px rgba(0, 0, 0, 0.2);
+    transition: background 0.3s;
+}
+
+.card-button:hover {
+    background: #d9ff94;
+}
+
+/* Зеленый круг с текстом */
+.draggable-indicator {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background: #c4ff6e;
+    color: black;
+    padding: 10px;
+    border-radius: 50%;
+    font-size: 14px;
+    font-weight: bold;
+}
